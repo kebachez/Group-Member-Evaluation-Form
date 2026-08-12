@@ -1,0 +1,57 @@
+---
+title: "Group Member Evaluation"
+author: "Kevin Bachez"
+date: "August 12, 2026"
+
+format:
+  html:
+    embed-resources: true
+    toc: true
+    theme: cosmo
+
+editor: visual
+---
+
+# Group Member Evaluation
+
+# Ron Sabilla
+
+**Grade: 100%**
+
+Ron completed **Section 1: Introduction and Client Challenge** and **Section 2: Business Objective and Project Objective**. He helped introduce CPP Farm Store’s main challenge, explain the purpose of the project, and establish the business and project goals that guided the rest of the presentation. His sections created a strong foundation for the recommendations that followed.
+
+# Sandy Zhu
+
+**Grade: 100%**
+
+Sandy completed **Section 3: Key Customer Journey Insight** and **Section 9: Final Recommendations**. She helped explain the major findings from the customer journey and connected those findings to the final recommendations for CPP Farm Store. Her work helped show how the customer experience issues identified earlier in the project could be addressed through the proposed omnichannel strategy.
+
+# Alexa Bueno
+
+**Grade: 100%**
+
+Alexa completed **Section 4: Shopify/Ecommerce Recommendation** and **Section 7: Creative Examples**. She contributed to explaining how CPP Farm Store could improve its ecommerce experience and also helped present the creative direction of the campaign. Her sections connected the online shopping recommendations with the visual and promotional side of the project.
+
+# Brian Vuong
+
+**Grade: 100%**
+
+Brian completed **Section 5: Product Feed/Retail-Media Recommendation** and **Section 6: Campaign Strategy**. He helped explain how CPP Farm Store products could be better prepared for online discovery and promotion. He also contributed to the campaign strategy by explaining the overall marketing approach, target audience, channels, and promotional direction.
+
+# Kevin Bachez
+
+**Grade: 100%**
+
+I completed **Section 8: Dashboard and Measurement Plan** and **Section 10: Closing**. I contributed to explaining how the success of the proposed strategy could be measured through KPIs and dashboard insights. I also helped close the presentation by summarizing the overall value of the group’s recommendations and reinforcing how the proposed omnichannel strategy could improve the CPP Farm Store customer experience and ecommerce potential.
+
+# Overall Evaluation
+
+Overall, each group member completed their assigned sections and contributed meaningfully to the final presentation. The presentation was divided across the team so that each person was responsible for important parts of the overall consulting story. Everyone contributed to developing a professional, client-oriented presentation that moved from the client challenge to specific recommendations and measurement.
+
+Based on the work completed by each group member, I believe everyone earned **100%** for their contribution.
+
+# MVP
+
+**Kevin Bachez**
+
+I selected myself as MVP because I completed my assigned sections and also remained actively involved in reviewing and helping finalize the overall project. My sections focused on measurement and the closing of the presentation, which helped connect the group’s recommendations to measurable outcomes and summarize the overall value of the proposed strategy for CPP Farm Store.
